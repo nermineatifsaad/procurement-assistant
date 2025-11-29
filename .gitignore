@@ -1,0 +1,78 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+procurement_assistant.log
+
+# Data files (too large for git)
+data/*.csv
+data/*.xlsx
+data/*.json
+
+# Keep data directory structure
+!data/.gitkeep
+
+# MongoDB dumps
+dumps/
+*.bson
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Evaluation reports and generated data
+evaluation/reports/*.html
+evaluation/reports/*.json
+evaluation/reports/*.txt
+evaluation/data/*.json
+
+# Claude Code
+.claude/
